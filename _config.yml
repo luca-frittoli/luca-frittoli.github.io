@@ -1,1 +1,21 @@
-theme: jekyll-theme-minimal
+# Site settings — GitHub Pages builds the site with Jekyll using these values.
+title: Luca Frittoli, Ph.D.
+description: Senior Data & Machine Learning Scientist — Ranking, Recommendation & Applied AI
+theme: minima
+
+author:
+  name: Luca Frittoli
+  email: luca.frittoli1@gmail.com
+email: luca.frittoli1@gmail.com
+
+# Social links shown in the footer
+github_username: luca-frittoli
+linkedin_username: luca-frittoli-64739b1b6
+
+# Pages shown in the top menu, in this order
+header_pages:
+  - employment.md
+  - projects.md
+  - skills.md
+  - education.md
+  - publications.md

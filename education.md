@@ -12,7 +12,12 @@ permalink: /education/
 Doctoral research carried out in collaboration with STMicroelectronics, on anomaly detection and open-set recognition in images and on change detection in high-dimensional data streams. See [employment]({{ '/employment/' | relative_url }}) for the research topics and [publications]({{ '/publications/' | relative_url }}) for the resulting papers.
 
 ### M.Sc. in Mathematics, 110/110 *cum laude*
-**Università degli Studi di Milano · 2016 – 2018**
+**Università degli Studi di Milano / Lund University · 2016 – 2018**
+
+Master's degree in Applied Mathematics with a focus on Probability, Optimization, and Time Series Analysis.
+
+### B.Sc. in Mathematics, 100/110
+**Università degli Studi di Milano · 2013 – 2016**
 
 ---
 

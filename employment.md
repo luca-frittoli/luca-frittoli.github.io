@@ -45,6 +45,7 @@ Ph.D. in Information Technology, in collaboration with STMicroelectronics. Main 
 - **Deep learning on 3D point clouds and neural network compression.**
   - *Related:* *Composite convolution: a flexible operator for deep learning on 3D point clouds* (Pattern Recognition, 2024).
 - **ML methods for cryptographic attacks and countermeasures.**
+  - *Related:* *Strengthening sequential side-channel attacks through change detection* (IACR TCHES, 2020).
 
 Alongside research, I was a **teaching assistant** in programming courses for undergraduate students at Politecnico di Milano (2019 – 2025) and provided **technical mentorship** in applied research projects.
 
@@ -56,5 +57,3 @@ See the full list on the [publications page]({{ '/publications/' | relative_url 
 **March 2018 – April 2019 · Agrate Brianza, Italy**
 
 Research on **machine learning and time series analysis methods for cryptographic side-channel attacks**.
-
-*Related:* *Strengthening sequential side-channel attacks through change detection* (IACR TCHES, 2020).
